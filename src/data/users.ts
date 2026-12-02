@@ -2007,4 +2007,20 @@ export const users: User[] = [
         preview: "https://private-user-images.githubusercontent.com/480173/590066077-5e125b10-2d5c-4506-ae72-94821853137c.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODQ5MTM3MDcsIm5iZiI6MTc4NDkxMzQwNywicGF0aCI6Ii80ODAxNzMvNTkwMDY2MDc3LTVlMTI1YjEwLTJkNWMtNDUwNi1hZTcyLTk0ODIxODUzMTM3Yy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwNzI0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDcyNFQxNzE2NDdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wNTMwNTI3MzMzZDM1ZmY0MmJhOTFhNjFkYjFlMjYzYmMzNTc3ZWRiYjE3MjNiMTQwNGZmZGViM2MyN2UxOWI4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.88Ss3ecKuZl8n9LbGWLBcUJ-ZvJSEUI3D0Y-IKLB07A",
       },
   },
+  {
+    updated: new Date("2026-12-02"),
+    flags: F.ImporterExporter | F.CharacterCreation | F.WebBrowser | F.Vrm10,
+    platforms: P.WebBrowser,
+    ja: {
+      title: "Riggle",
+      url: "https://riggle3d.com/ja/",
+      description: "人型のGLB/FBX（リグ不問）、MMD（PMX）モデル、キャラクター画像から、リップシンク・瞬き・表情に対応したVRM 1.0を生成できるオンラインコンバーター。毎月1体目は無料、APIも提供。",
+      preview: "https://riggle3d.com/og.png"
+    },
+    en: {
+      title: "Riggle",
+      url: "https://riggle3d.com/en/",
+      description: "Online converter: upload a humanoid GLB or FBX (rigged or not), an MMD (PMX) model or a character picture, and download a VRM 1.0 that talks, blinks and shows emotions. First model each month is free; API available.",
+    },
+  },
 ];
