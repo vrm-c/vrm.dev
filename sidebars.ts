@@ -219,6 +219,7 @@ const sidebars: SidebarsConfig = {
       link: { type: "doc", id: "vrm1/springbone/index" },
       items: [
         "vrm1/springbone/extended_collider",
+        "vrm1/springbone/limit",
       ],
     },
     "vrm1/emission",
