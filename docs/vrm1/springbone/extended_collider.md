@@ -4,7 +4,7 @@
 
 ## VRMC_springBone_extended_collider とは？
 
-`VRMC_springBone_extended_collider` は、 [`VRMC_springBone`](..) 拡張に対して、利用できるコライダー形状を追加する拡張です。
+`VRMC_springBone_extended_collider` は、 [`VRMC_springBone`](./index.md) 拡張に対して、利用できるコライダー形状を追加する拡張です。
 
 ## 追加されるコライダー拡張
 
