@@ -2008,23 +2008,6 @@ export const users: User[] = [
       },
   },
   {
-    "flags": F.CharacterCreation | F.ImporterExporter | F.WebBrowser | F.Viewer | F.VrmAnimation | F.Vrm10,
-    "platforms": P.WebBrowser,
-    "ja": {
-      "title": "Almighty",
-      "url": "https://almighty.you/ja/image-to-vrm",
-      "description": "ブラウザで使えるVRMツール。イラスト1枚からVRMアバターを作成 (有料。完成した3Dを見てから購入を決められます)。FBX / GLB / PMX / VRoidとVRMの相互変換、VRMビューア、揺れ物とパーフェクトシンクの設定、VRMAの書き出しは無料枠あり。`0.x`と`1.0`に対応し、変換するファイルはアップロードされません",
-      "preview": "https://almighty.you/samples/cards/dance-singer-front.jpg"
-    },
-    "en": {
-      "title": "Almighty",
-      "url": "https://almighty.you/image-to-vrm",
-      "description": "VRM tools in the browser. Make a VRM avatar from one picture (paid: you see the finished 3D character before you decide). Convert between VRM and FBX, GLB, PMX or VRoid files, view VRMs, set up spring bones and Perfect Sync, and export VRMA, with free downloads every day. Reads and writes `0.x` and `1.0`; files you convert are not uploaded.",
-      "preview": "https://almighty.you/samples/cards/dance-singer-front.jpg"
-    },
-    "updated": new Date("2026-12-26"),
-  },
-  {
     "flags": F.CharacterCreation | F.ImporterExporter | F.Viewer | F.VrmAnimation | F.WebBrowser | F.Vrm10,
     "platforms": P.WebBrowser,
     "ja": {
