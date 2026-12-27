@@ -2007,4 +2007,21 @@ export const users: User[] = [
         preview: "https://private-user-images.githubusercontent.com/480173/590066077-5e125b10-2d5c-4506-ae72-94821853137c.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODQ5MTM3MDcsIm5iZiI6MTc4NDkxMzQwNywicGF0aCI6Ii80ODAxNzMvNTkwMDY2MDc3LTVlMTI1YjEwLTJkNWMtNDUwNi1hZTcyLTk0ODIxODUzMTM3Yy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwNzI0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDcyNFQxNzE2NDdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wNTMwNTI3MzMzZDM1ZmY0MmJhOTFhNjFkYjFlMjYzYmMzNTc3ZWRiYjE3MjNiMTQwNGZmZGViM2MyN2UxOWI4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.88Ss3ecKuZl8n9LbGWLBcUJ-ZvJSEUI3D0Y-IKLB07A",
       },
   },
+  {
+    "flags": F.CharacterCreation | F.ImporterExporter | F.Viewer | F.VrmAnimation | F.WebBrowser | F.Vrm10,
+    "platforms": P.WebBrowser,
+    "ja": {
+      "title": "Almighty",
+      "url": "https://almighty.you/ja/image-to-vrm",
+      "description": "1枚のイラストや写真から、指ボーン・まばたき・口の動き・揺れもの付きのVRM（`0.x` と `1.0`）をAIで作成するWebサービス（800円、3Dで確認してから支払い）。ブラウザ内で動くビューアーと変換ツールもあり、毎日の無料枠付き、ファイルはアップロードされません: [VRMビューアー](https://almighty.you/ja/vrm-viewer), [GLB → VRM](https://almighty.you/ja/glb-to-vrm), [FBX → VRM](https://almighty.you/ja/fbx-to-vrm), [PMX → VRM](https://almighty.you/ja/pmx-to-vrm), [Mixamo → VRMA](https://almighty.you/ja/mixamo-to-vrma)",
+      "preview": "https://almighty.you/samples/cards/dance-singer-front.jpg"
+    },
+    "en": {
+      "title": "Almighty",
+      "url": "https://almighty.you/image-to-vrm",
+      "description": "Web service that makes a VRM avatar (`0.x` and `1.0`) with fingers, blinking, lip sync and spring bones from one drawing or photo with AI ($5, seen in 3D before paying). Also a viewer and converters that run in the browser without an upload, with free downloads every day: [VRM viewer](https://almighty.you/vrm-viewer), [GLB to VRM](https://almighty.you/glb-to-vrm), [FBX to VRM](https://almighty.you/fbx-to-vrm), [PMX to VRM](https://almighty.you/pmx-to-vrm), [Mixamo to VRMA](https://almighty.you/mixamo-to-vrma)",
+      "preview": "https://almighty.you/samples/cards/dance-singer-front.jpg"
+    },
+    "updated": new Date("2026-12-27"),
+  },
 ];
